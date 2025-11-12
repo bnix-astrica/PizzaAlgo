@@ -1,0 +1,5 @@
+1. decide which business to order from 
+1a. Adding a new line
+2. Decide which type of pizza to order 
+3. Pick up the pizza and have it delivered
+4. Repeat process
